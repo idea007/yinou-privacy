@@ -1,0 +1,406 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#0c203d">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="了解音偶在 iPhone 和 iPad 上如何处理你的音乐、视频、人偶、购买和可选分析数据，以及如何管理或删除这些信息。">
+  <title>音偶 · 隐私政策</title>
+  <style>
+    :root {
+      color-scheme:light;
+      --ink:#132b46;
+      --text:#34485c;
+      --muted:#586d81;
+      --brass:#8d602b;
+      --line:#dce2e6;
+      font:16px/1.85 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","PingFang TC","Microsoft YaHei",sans-serif;
+      background:#fcfbf8;
+      color:var(--text);
+    }
+    * { box-sizing:border-box }
+    [hidden] { display:none !important }
+    body, h1, h2, p { margin:0 }
+    a { color:#215d88; text-underline-offset:4px; overflow-wrap:anywhere }
+    a:hover { color:var(--brass) }
+    :focus-visible { outline:3px solid #568bb2; outline-offset:4px }
+    .wrap { width:min(1040px,90%); margin-inline:auto }
+    header {
+      background:radial-gradient(ellipse at 72% 0,#3c6187 0,transparent 45%),linear-gradient(115deg,#0b1c34,#173251 70%,#0a203b);
+      color:#fff; overflow:hidden; border-bottom:2px solid #cba46a;
+    }
+    .mast { position:relative; isolation:isolate; padding:26px 0 42px }
+    .scene { z-index:-1; position:absolute; right:4%; bottom:0; height:100%; overflow:visible; pointer-events:none }
+    .bar,.brand,.locale { display:flex; align-items:center }
+    .bar { justify-content:space-between }
+    .brand { font-size:21px; font-weight:600; letter-spacing:.1em; gap:13px }
+    .brand span { font:500 12px/1 system-ui; letter-spacing:.27em; color:#f2d299; padding-left:14px; border-left:1px solid #edce9780 }
+    .locale { position:relative; color:#f4f7fc }
+    .locale svg { position:absolute; width:17px; pointer-events:none }
+    .locale::after { content:""; pointer-events:none; position:absolute; right:4px; width:6px; height:6px; border:solid currentColor; border-width:0 1.5px 1.5px 0; transform:translateY(-2px) rotate(45deg) }
+    select {
+      appearance:none; border:none; border-radius:0; padding:0 21px 0 24px;
+      height:44px; background:transparent; font:inherit; font-size:14px; color:inherit; cursor:pointer;
+    }
+    select:focus-visible { outline-color:#ffdc9c }
+    option { color:var(--ink); background:white }
+    h1 { font:600 clamp(36px,4.5vw,54px)/1.25 "Songti SC","Songti TC","Noto Serif CJK SC",serif; letter-spacing:.08em; margin:42px 0 14px; text-wrap:balance }
+    :lang(en) h1 { font-family:Georgia,serif; letter-spacing:-.02em; font-weight:400 }
+    .date,#updated { font-size:14px; line-height:1.65; color:#ccdbec; font-variant-numeric:tabular-nums }
+    .date { color:var(--muted); margin:0 0 18px }
+    #updated span::before { content:" · "; padding:0 .6em }
+    .layout { display:grid; grid-template-columns:232px minmax(0,690px); justify-content:space-between; gap:6%; align-items:start; padding-block:52px 70px }
+    main { min-width:0 }
+    nav[hidden] + main { grid-column:1/-1; width:min(100%,690px); margin-inline:auto }
+    nav { position:sticky; top:28px; max-height:calc(100vh - 56px); overflow:auto; padding:5px 4px 12px }
+    #contents { color:var(--ink); line-height:1.4; letter-spacing:.06em; padding:0 0 15px; font-family:inherit; font-weight:600; font-size:15px }
+    nav a { display:flex; gap:14px; align-items:baseline; text-decoration:none; font-size:15px; line-height:1.55;
+      color:var(--muted); border-left:2px solid var(--line); padding:10px 4px 10px 16px; outline-offset:-2px }
+    nav a::before,h2::before { font:500 13px/1.6 ui-monospace,monospace; color:var(--brass) }
+    #topics,article { counter-reset:section }
+    nav a,h2 { counter-increment:section }
+    nav a::before,h2::before { content:counter(section,decimal-leading-zero) }
+    nav a[aria-current] { border-color:#b58642; color:var(--ink); font-weight:600 }
+    p { margin:0 0 .85em }
+    article { overflow-wrap:anywhere }
+    .lead { color:var(--ink); font-size:19px; margin-bottom:0; line-height:1.8; text-wrap:pretty }
+    h2 { display:flex; align-items:baseline; gap:14px; scroll-margin-top:26px; margin:34px 0 16px; padding-top:29px; border-top:1px solid var(--line); color:var(--ink); font-size:23px; font-weight:600; line-height:1.5 }
+    h2::before { font-size:16px; font-weight:400 }
+    strong { color:var(--ink); font-weight:600 }
+    footer { border-top:1px solid var(--line); padding:24px 0 32px; display:flex; flex-wrap:wrap; gap:12px 28px; align-items:baseline; font-size:14px; line-height:1.55 }
+    footer a { color:var(--muted) }
+    #up { margin-left:auto; text-decoration:none }
+    @media (max-width:900px) {
+      .layout { grid-template-columns:205px minmax(0,1fr); gap:4% }
+      .scene { right:-6% }
+    }
+    @media (max-width:740px) {
+      .wrap { width:calc(100% - 44px) }
+      .layout { display:block; padding:24px 0 40px }
+      .mast { padding:11px 0 26px }
+      .brand { font-size:18px; gap:9px }
+      .brand span { font-size:10px; padding-left:10px }
+      h1 { font-size:clamp(27px,8vw,37px); margin:28px 0 13px; max-width:66% }
+      .scene { height:77%; left:78%; right:auto; transform:translateX(-50%) }
+      .date,#updated { font-size:13px; max-width:64% }
+      #updated span { display:block }
+      #updated span::before { content:none }
+      nav { position:static; max-height:none; padding:0; margin-bottom:24px; border-bottom:1px solid var(--line) }
+      #contents { padding:0; letter-spacing:0 }
+      button { font:inherit; color:inherit; border:0; padding:0 3px 15px 0; width:100%; background:none; text-align:left; display:flex; align-items:center; justify-content:space-between; cursor:pointer }
+      button::after { content:""; width:8px; height:8px; border:solid var(--brass); border-width:0 1.5px 1.5px 0; transform:rotate(45deg) }
+      button[aria-expanded=true]::after { transform:rotate(225deg) }
+      #topics { padding:0 0 16px }
+      .lead { font-size:17px }
+      h2 { font-size:20px; gap:10px; padding-top:24px; margin:28px 0 13px }
+      h2::before { font-size:14px }
+      footer { gap:14px 22px; padding-block:22px; font-size:13px }
+    }
+    @media (max-width:520px) {
+      .scene { height:74%; left:80% }
+      #updated { max-width:69%; font-size:12px }
+      select { font-size:13px }
+    }
+    @media print {
+      .scene,nav,.locale,footer { display:none }
+      .wrap,.layout { width:100%; display:block; padding:0 }
+      header,#updated,.brand span { color:var(--ink); background:none; border:none }
+      .mast { padding-top:0; padding-bottom:12px }
+      h1 { font-size:22pt; margin:0 }
+      h2 { font-size:14pt; break-after:avoid; padding-top:10px; margin:15px 0 2px }
+      body,.lead { font-size:11pt; line-height:1.55 }
+      a { color:inherit }
+    }
+  </style>
+</head>
+<body id="top">
+  <header>
+    <div class="wrap mast">
+      <div class="bar">
+        <div class="brand">音偶<span>YINOU</span></div>
+        <label class="locale" hidden>
+          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+            <circle cx="10" cy="10" r="8.5"/><ellipse cx="10" cy="10" rx="3.7" ry="8.5"/><path d="M1.5 10h17"/>
+          </svg>
+          <select id="language" aria-label="语言">
+            <option lang="zh-Hans" value="zh-Hans">简体中文</option>
+            <option lang="zh-Hant" value="zh-Hant">繁體中文</option>
+            <option lang="en" value="en">English</option>
+          </select>
+        </label>
+      </div>
+      <h1>隐私政策</h1>
+      <p id="updated"></p>
+      <svg class="scene" viewBox="0 0 600 300" aria-hidden="true" fill="none">
+        <defs>
+          <radialGradient id="pool">
+            <stop stop-color="#fff3ca" stop-opacity=".51"/>
+            <stop offset="1" stop-color="#9fc8ff" stop-opacity="0"/>
+          </radialGradient>
+          <linearGradient id="ribbon">
+            <stop stop-color="#ffdd93" stop-opacity="0"/>
+            <stop offset=".4" stop-color="#ffe0a0" stop-opacity=".72"/>
+            <stop offset="1" stop-color="#ffe2a1" stop-opacity=".16"/>
+          </linearGradient>
+          <path id="staff" d="M-64 192C100 58 230 340 541 174S820 110 1000 165"/>
+          <path id="star" fill="#ffde9c" d="M0-7Q.8-.8 5 0Q.8.8 0 7Q-.8.8-5 0Q-.8-.8 0-7"/>
+          <linearGradient id="porcelain" x2=".9" y2=".25">
+            <stop stop-color="#c9dbf5"/>
+            <stop offset=".45" stop-color="#fff"/>
+            <stop offset="1" stop-color="#b6caeb"/>
+          </linearGradient>
+          <radialGradient id="gold" cx=".3" cy=".25" r=".82">
+            <stop stop-color="#fff4b9"/>
+            <stop offset=".5" stop-color="#f7c55a"/>
+            <stop offset="1" stop-color="#c27817"/>
+          </radialGradient>
+        </defs>
+        <g stroke="#d1e6ff" opacity=".16">
+          <circle cx="300" cy="154" r="120"/><circle cx="300" cy="154" r="126" stroke-dasharray="2 6"/>
+          <circle cx="300" cy="154" r="205" opacity=".44"/>
+        </g>
+        <g stroke="url(#ribbon)" stroke-width=".9">
+          <use href="#staff"/><use href="#staff" y="9"/><use href="#staff" y="18"/>
+          <use href="#staff" y="27"/><use href="#staff" y="36"/>
+        </g>
+        <ellipse cx="292" cy="278" rx="116" ry="18" fill="url(#pool)"/>
+        <ellipse cx="292" cy="278" rx="80" ry="6" stroke="#ffe3a7" opacity=".48"/>
+        <g fill="#ffda91">
+          <circle cx="180" cy="154" r="2.6"/><circle cx="400" cy="88" r="3"/>
+          <circle cx="443" cy="188" r="1.8"/><circle cx="219" cy="65" r="1.5"/>
+          <circle cx="126" cy="187" r="1.7"/><circle cx="465" cy="122" r="1.6"/>
+        </g>
+        <use href="#star" x="169" y="100"/><use href="#star" x="427" y="145"/>
+        <use href="#star" x="381" y="232"/><use href="#star" x="259" y="47"/>
+        <!-- The porcelain dancer from the Yinou app icon, embedded for standalone hosting. -->
+        <g transform="translate(171 37) scale(.72)">
+          <g fill="url(#porcelain)">
+            <path d="M222 100Q227 86 235 71Q236 60 244 45Q241 36 246 26Q248 23 248 32L253 25Q257 22 254 31Q260 27 258 34L250 47Q248 66 244 75L231 105Z"/>
+            <path d="M188 107Q168 101 153 94L120 79Q107 78 98 71Q95 68 105 70Q93 64 101 64L110 66Q99 56 109 60Q119 66 124 72L157 84L192 97Z"/>
+            <path d="M138 130Q119 132 104 116L86 105Q81 96 75 96Q66 104 81 111C106 125 106 138 128 140L147 148Z"/>
+            <path d="M177 176L201 184Q194 211 185 234C184 261 176 265 172 306Q164 335 156 333Q154 321 164 305C172 261 163 260 175 232Z"/>
+            <path d="M189 98Q208 97 206 84L215 84Q214 95 225 99C226 114 232 122 221 130Q213 142 209 156L186 143C203 134 189 116 189 98Z"/>
+            <path d="M197 64C198 48 221 48 222 65Q222 86 211 87Q201 87 197 64Z"/>
+          </g>
+          <g fill="url(#gold)">
+            <path d="M197 61L205 61 210 55 215 60 220 58 222 63Q207 66 197 64Z"/>
+            <circle cx="190" cy="102" r="7.5"/><circle cx="227" cy="102" r="7"/>
+            <circle cx="155" cy="89" r="5.8"/><circle cx="240" cy="74" r="5.8"/>
+            <circle cx="122" cy="76" r="4"/><circle cx="247" cy="46" r="4"/>
+            <circle cx="127" cy="136" r="6.5"/><circle cx="84" cy="108" r="4.5"/>
+            <circle cx="180" cy="233" r="6.5"/><circle cx="168" cy="305" r="4.5"/>
+          </g>
+          <path fill="url(#porcelain)" d="M123 140L128 130 137 131 145 123Q155 124 186 141L210 154Q234 165 253 179L260 191 244 201 239 195 234 198 226 191 219 195 212 189 205 195 197 191 190 194 178 188 173 191Q147 170 138 150L127 152Z"/>
+          <path fill="#a4bee4" d="M138 146L184 144 157 150ZM160 177L188 147 172 187ZM189 192L195 152 198 190ZM219 194L204 156 229 189ZM245 198L211 158 256 191Z"/>
+          <path fill="none" stroke="#f4c568" stroke-width="2.6" d="M149 124Q130 140 152 151Q161 167 177 177L182 174 192 180 197 177 206 181 212 177 219 181 226 179 230 185 237 183 240 187 253 179"/>
+          <path fill="url(#gold)" d="M184 142L188 139Q196 150 211 153L209 159Q190 155 184 142Z"/>
+        </g>
+      </svg>
+    </div>
+  </header>
+  <div class="wrap layout">
+    <nav aria-labelledby="contents" hidden>
+      <div id="contents"></div>
+      <div id="topics"></div>
+    </nav>
+    <main>
+<article lang="zh-Hans">
+  <p class="date">更新于 <time datetime="2026-12-22">2026 年 12 月 22 日</time>　·　iPhone 和 iPad</p>
+  <p class="lead">在音偶，你可以直接播放内置音乐，无需注册账号。导入的音乐、视频和人偶在设备上处理。应用分析默认关闭。</p>
+
+  <h2>你的文件与舞台设置</h2>
+  <p>你通过系统选择器选取<strong>音乐或视频</strong>后，音偶在本机播放音乐、分析节拍，或从视频中估算身体关节的位置来驱动人偶。音偶不进行身份识别，也不会把这些文件或动作数据上传给开发者。选择云端文件时，系统可能先从文件提供方下载副本。</p>
+  <p>导入的音视频列表只保留到本次运行结束。系统会管理临时文件，音偶会在下次启动时清理从照片图库导入的视频临时副本。</p>
+  <p>为便于下次继续使用，音偶在本机保存<strong>人偶模型副本和偏好设置</strong>，包括播放进度、舞台选择和界面语言。有访问权限时，可以在人偶设置中移除选中的模型副本，原文件会保留。订阅到期不会自动删除模型。</p>
+  <p><strong>锁屏上的播放控件</strong>可能显示曲名和进度。如果开启“迷你舞者”，切到后台时的舞姿和人偶图像也可能显示在锁屏与灵动岛上，包括你导入的人偶。可在音偶设置中关闭此功能。</p>
+
+  <h2>在线音乐与外部服务</h2>
+  <p>经你授权，音偶通过 <strong>Apple Music</strong> 读取歌单和歌曲信息，向 Apple 提交搜索词，播放你选中的歌曲。你可以在系统的“隐私与安全性”设置中撤销媒体与 Apple Music 权限。</p>
+  <p>在 <strong>Audius</strong> 栏浏览、搜索或播放时，音偶会向 Audius 请求曲目、歌单和音频。请求可能包含搜索词、流派、曲目或歌单编号及应用名称。</p>
+  <p>仅在开发调试版中，开启 Apple Music 自动调舞速后，音偶可能向 Deezer、MusicBrainz 和 AcousticBrainz 发送公开录音标识来查询节拍。你可以在 Apple Music 曲库中关闭此选项。</p>
+  <p>联网时，服务提供方可能收到 IP 地址等连接信息，并可能在你所在地区以外处理请求。打开外部链接后，相关网站按其隐私政策处理访问数据。你可以只使用内置曲库和本地文件。</p>
+
+  <h2>订阅、买断与恢复购买</h2>
+  <p>Apple 处理付款、续订和退款。音偶通过 StoreKit 获取商品信息，并在设备上核验商品编号、交易状态、到期或撤销信息，用于解锁功能和恢复购买。音偶不会获得你的 Apple 账户密码或银行卡号。</p>
+  <p>你可以在“设置 → 订阅管理”中恢复购买或管理续订。删除 App 不会取消订阅，也不会清除 Apple 保存的交易记录。</p>
+
+  <h2>可选统计与反馈</h2>
+  <p>在“设置 → 应用分析”开启统计后，音偶只在本机累计打开应用和请求播放的次数。你主动分享时，报告仅包含应用版本与这两项计数，用于改进播放体验。关闭开关会删除本机计数，不影响播放和购买。</p>
+  <p>使用“反馈”时，音偶会附上应用名称和版本。统计和反馈都通过系统分享，由你选择接收人并确认发送。若直接发邮件给我们，我们也会收到发件地址和你提供的内容。请勿发送密码、付款凭证或私人影音。</p>
+
+  <h2>保存、删除与信息保护</h2>
+  <p>“清理缓存”会清除临时网页和网络缓存，保留模型、偏好和购买权益。你可以更改设置，或在保留原件后删除 App 以移除本机应用数据。已发出的邮件或分享内容需向接收方请求删除。</p>
+  <p>我们仅在处理你发来的反馈、统计或隐私请求所需的最短时间内保留相关信息，处理完成后删除或匿名化，依法需保留的部分除外。我们限制信息访问范围，不出售个人信息，不用于跨应用广告跟踪。若委托第三方处理个人信息，我们会要求其提供同等保护。</p>
+
+  <h2>未成年人和政策更新</h2>
+  <p>未成年人请与监护人一起阅读本政策。未满 14 周岁的儿童应在监护人同意和指导下使用。请勿向我们发送儿童个人信息。监护人如发现误发，可联系我们删除。</p>
+  <p>功能或数据处理方式改变时，我们会更新本页和日期。涉及重要变化时，我们会在应用中提示，并在需要时重新征得同意。</p>
+
+  <h2>联系我们</h2>
+  <p>iOS 和 iPadOS 版音偶由 <strong>PengFei Li</strong> 运营。如需查阅、复制、更正或删除个人信息，撤回同意或提出隐私问题，请发邮件至 <a href="mailto:idea0@foxmail.com" target="_blank" rel="noreferrer">idea0@foxmail.com</a>。我们会在必要范围内核实身份，处理请求并回复。</p>
+</article>
+
+<article lang="zh-Hant" hidden>
+  <p class="date">更新於 <time datetime="2026-12-22">2026 年 12 月 22 日</time>　·　iPhone 和 iPad</p>
+  <p class="lead">使用音偶時，無須註冊帳號即可播放內建音樂。匯入的音樂、影片和人偶都在裝置上處理。應用分析預設關閉。</p>
+
+  <h2>你的檔案與舞台設定</h2>
+  <p>你透過系統選取<strong>音樂或影片</strong>後，音偶會在裝置上播放音樂、分析節拍，或從影片估算身體關節的位置，讓人偶跟著跳舞。音偶不會辨識身分，也不會將這些檔案或動作資料上傳給開發者。選取雲端檔案時，系統可能先向檔案提供者下載副本。</p>
+  <p>匯入的影音清單只保留到本次執行結束。系統會管理暫存檔案，音偶會在下次啟動時清除從照片圖庫匯入的影片暫存副本。</p>
+  <p>為方便下次使用，音偶會在裝置上儲存<strong>人偶模型副本和偏好設定</strong>，包括播放進度、舞台選擇與介面語言。有取用權限時，可在人偶設定中移除所選模型的副本，原始檔案會保留。訂閱到期不會自動刪除模型。</p>
+  <p><strong>鎖定畫面上的播放控制項</strong>可能顯示曲名和進度。開啟「迷你舞者」後，切換到背景時的舞姿和人偶影像也可能出現在鎖定畫面與動態島上，包括你匯入的人偶。可在音偶設定中關閉此功能。</p>
+
+  <h2>線上音樂與外部服務</h2>
+  <p>經你授權後，音偶會透過 <strong>Apple Music</strong> 讀取播放列表和歌曲資訊，將搜尋詞傳送給 Apple，並播放你選取的歌曲。你可以在系統的「隱私權與安全性」設定中撤銷媒體與 Apple Music 權限。</p>
+  <p>在 <strong>Audius</strong> 分頁瀏覽、搜尋或播放時，音偶會向 Audius 要求曲目、播放列表和音訊。要求可能包含搜尋詞、曲風、曲目或播放列表編號及 App 名稱。</p>
+  <p>僅在開發測試版中，開啟 Apple Music 自動調整舞速後，音偶可能向 Deezer、MusicBrainz 和 AcousticBrainz 傳送公開錄音識別碼來查詢節拍。你可以在 Apple Music 曲庫中關閉此選項。</p>
+  <p>連線時，服務提供者可能收到 IP 位址等連線資訊，並可能在你所在地區以外處理要求。開啟外部連結後，相關網站依其隱私權政策處理瀏覽資料。你也可以只使用內建曲庫與本機檔案。</p>
+
+  <h2>訂閱、買斷與回復購買</h2>
+  <p>Apple 處理付款、續訂和退款。音偶透過 StoreKit 取得商品資訊，並在裝置上驗證商品編號、交易狀態、到期或撤銷資訊，用於解鎖功能和回復購買。音偶不會取得你的 Apple 帳號密碼或銀行卡號。</p>
+  <p>你可以在「設定 → 訂閱管理」回復購買或管理續訂。刪除 App 不會取消訂閱，也不會清除 Apple 儲存的交易紀錄。</p>
+
+  <h2>選用統計與意見回饋</h2>
+  <p>在「設定 → 應用分析」開啟統計後，音偶只會在裝置上累計開啟 App 和請求播放的次數。你主動分享時，報告只含 App 版本和這兩項計數，用於改善播放體驗。關閉開關會刪除本機計數，不影響播放與購買。</p>
+  <p>使用「意見回饋」時，音偶會附上 App 名稱和版本。統計與回饋均透過系統分享，由你選擇收件人並確認傳送。若直接寄信給我們，我們也會收到寄件地址和你提供的內容。請勿傳送密碼、付款憑證或私人影音。</p>
+
+  <h2>保存、刪除與資料保護</h2>
+  <p>「清除快取」會清除暫存的網頁和網路快取，保留模型、偏好與購買權益。你可以變更設定，或在保留原始檔案後刪除 App 來移除本機 App 資料。已寄出的郵件或分享內容需向收件人要求刪除。</p>
+  <p>我們僅在處理你寄來的回饋、統計或隱私權請求所需的最短期間內保留資訊，處理完成後刪除或匿名化，依法須保留的部分除外。我們限制資料的存取範圍，不出售個人資料，不用於跨 App 廣告追蹤。若委託第三方處理個人資料，我們會要求對方提供同等保護。</p>
+
+  <h2>未成年人與政策更新</h2>
+  <p>未成年人請與監護人一同閱讀本政策。未滿 14 歲的兒童應在監護人同意與指導下使用。請勿將兒童個人資料傳送給我們。監護人如發現誤傳，可聯絡我們刪除。</p>
+  <p>功能或資料處理方式變更時，我們會更新本頁和日期。若有重大變更，我們會在 App 中提示，並在需要時重新徵得同意。</p>
+
+  <h2>聯絡我們</h2>
+  <p>iOS 和 iPadOS 版音偶由 <strong>PengFei Li</strong> 營運。如需查閱、複製、更正或刪除個人資料、撤回同意，或提出隱私權問題，請寄信至 <a href="mailto:idea0@foxmail.com" target="_blank" rel="noreferrer">idea0@foxmail.com</a>。我們會在必要範圍內核實身分，處理請求並回覆。</p>
+</article>
+
+<article lang="en" hidden>
+  <p class="date">Updated <time datetime="2026-12-22">December 22, 2026</time> · iPhone and iPad</p>
+  <p class="lead">Play the music included in Yinou without creating an account. Your device processes the music, videos and dancers you import. App analytics is off by default.</p>
+
+  <h2>Files and stage settings</h2>
+  <p>When you select <strong>music or a video</strong> using the system picker, Yinou plays the music, analyzes the beat or estimates joint positions in the video to animate your dancer. This happens on your device. Yinou does not identify people or upload your files or motion data to the developer. For files stored in the cloud, your system may download a copy from the file provider.</p>
+  <p>The list of imported music and videos lasts for the current session. The system manages temporary files. Yinou clears temporary copies of videos imported from Photos the next time the app starts.</p>
+  <p>Yinou saves <strong>imported model copies</strong>, playback position, stage choices and language settings on your device so you can resume later. While you have access to a model, you can remove its copy in dancer settings. Your original file stays intact. Models remain on the device if your subscription expires.</p>
+  <p>Playback controls on the <strong>Lock Screen</strong> may show the track title and progress. If you turn on Mini Dancer, a snapshot of the dancer and pose when you leave the app may also appear on the Lock Screen and Dynamic Island. This includes imported dancers. You can turn this off in Yinou settings.</p>
+
+  <h2>Online music and other services</h2>
+  <p>With your permission, Yinou uses <strong>Apple Music</strong> to read playlists and track information, send search terms to Apple and play the songs you select. You can revoke Media &amp; Apple Music access under Privacy &amp; Security in system settings.</p>
+  <p>When you browse, search or stream in the <strong>Audius</strong> library, Yinou requests tracks, playlists and audio from Audius. Requests may include search terms, genres, track or playlist IDs and the app name.</p>
+  <p>Only in development builds, automatic dance tempo for Apple Music may send public recording identifiers to Deezer, MusicBrainz and AcousticBrainz to look up beats. You can disable this option in the Apple Music library.</p>
+  <p>Online services may receive connection information such as your IP address and process requests outside your region. External websites handle visits under their own privacy policies. You can choose to use only the built-in library and local files.</p>
+
+  <h2>Subscriptions and purchases</h2>
+  <p>Apple handles payments, renewals and refunds. Yinou uses StoreKit to retrieve product details and verify product IDs, transaction status, expiration and revocation on your device. This unlocks features and restores access. Yinou does not receive your Apple Account password or payment card number.</p>
+  <p>Go to Settings → Manage plan to restore purchases or manage renewals. Deleting the app leaves subscriptions active and Apple’s transaction history intact.</p>
+
+  <h2>Optional analytics and feedback</h2>
+  <p>If you opt in under Settings → App analytics, Yinou counts app launches and play requests on your device. When you choose to share a report, it contains only the app version and these two counts to help improve playback. Turning analytics off deletes the local counts. Playback and purchases keep working.</p>
+  <p>Feedback includes the app name and version. The system share sheet lets you choose who receives a report or feedback and confirm sending. If you email us, we receive your email address and the content you send. Please leave out passwords, payment receipts and private media.</p>
+
+  <h2>Retention, deletion and protection</h2>
+  <p>Clear cache removes temporary web and network caches. It keeps your models, preferences and purchases. You can change your settings or, after saving your originals, delete the app to remove local app data. Contact the recipient to request deletion of anything you already shared.</p>
+  <p>We keep feedback, reports and privacy requests only as long as needed to handle them, then delete or anonymize the information unless the law requires retention. We limit access to your information. We do not sell personal information or use it for cross-app ad tracking. If we engage another party to process personal information, we require equivalent protection.</p>
+
+  <h2>Children and policy updates</h2>
+  <p>Minors should read this policy with a parent or guardian. Children under 14 should use Yinou with a guardian’s permission and guidance. Please avoid sending us children’s personal information. Guardians can ask us to delete anything sent by mistake.</p>
+  <p>We update this page and date when features or data practices change. For material changes, we will notify you in the app and seek fresh consent where required.</p>
+
+  <h2>Contact us</h2>
+  <p><strong>PengFei Li</strong> operates Yinou for iOS and iPadOS. Email <a href="mailto:idea0@foxmail.com" target="_blank" rel="noreferrer">idea0@foxmail.com</a> to access, copy, correct or delete personal information, withdraw consent or ask a privacy question. We will verify your identity only as needed to handle your request and respond.</p>
+</article>
+    </main>
+  </div>
+  <footer class="wrap">
+    <span id="services">第三方隐私政策</span>
+    <a href="https://www.apple.com.cn/legal/privacy/data/zh-cn/apple-music/" target="_blank" rel="noreferrer">Apple Music</a>
+    <a href="https://www.apple.com.cn/legal/privacy/data/zh-cn/app-store/" target="_blank" rel="noreferrer">App Store</a>
+    <a href="https://audius.co/documents/PrivacyPolicy.pdf" target="_blank" rel="noreferrer">Audius (PDF)</a>
+    <a href="#top" id="up">返回顶部 ↑</a>
+  </footer>
+  <script>
+    // The simplified Chinese article remains readable with scripts disabled.
+    const byId = id => document.getElementById(id)
+    const labels = {
+      'zh-Hans':['隐私政策','语言','本页目录','第三方隐私政策','返回顶部 ↑'],
+      'zh-Hant':['隱私權政策','語言','本頁目錄','第三方隱私權政策','回到頂部 ↑'],
+      en:['Privacy Policy','Language','On this page','Third-party privacy policies','Back to top ↑']
+    }
+    const sections = ['files','music','purchases','analytics','data','updates','contact']
+    const language = byId('language'), contents = byId('contents'), topics = byId('topics')
+    const compact = matchMedia('(max-width:740px)')
+    const toggle = document.createElement('button')
+    toggle.setAttribute('aria-controls','topics')
+    const articles = [...document.querySelectorAll('article')]
+    let headings = []
+    function expand(open) {
+      toggle.setAttribute('aria-expanded',String(open))
+      topics.hidden = !open
+    }
+    function showContents() {
+      contents.replaceChildren(compact.matches ? toggle : toggle.textContent)
+      expand(!compact.matches)
+    }
+    toggle.onclick = () => expand(topics.hidden)
+    topics.onclick = () => { if (compact.matches) expand(false) }
+    compact.addEventListener('change',showContents)
+    function markSection() {
+      const bottom = innerHeight + scrollY >= document.documentElement.scrollHeight - 2
+      let index = headings.length - 1
+      while (!bottom && index > 0 && headings[index].getBoundingClientRect().top > 100) index--
+      for (const [i,a] of [...topics.children].entries()) {
+        if (i === index) a.setAttribute('aria-current','location')
+        else a.removeAttribute('aria-current')
+      }
+    }
+    function show(lang) {
+      const [title,locale,menu,services,up] = labels[lang]
+      document.documentElement.lang = language.value = lang
+      document.title = (lang === 'en' ? 'Yinou' : '音偶') + ' · ' + title
+      document.querySelector('h1').textContent = title
+      language.setAttribute('aria-label',locale)
+      toggle.textContent = menu
+      byId('services').textContent = services
+      byId('up').textContent = up
+      for (const h of headings) h.removeAttribute('id')
+      for (const article of articles) article.hidden = article.lang !== lang
+      const active = articles.find(a => a.lang === lang)
+      const date = active.querySelector('.date')
+      const [updated,devices] = date.textContent.split('·')
+      const platforms = document.createElement('span')
+      platforms.textContent = devices.trim()
+      byId('updated').replaceChildren(updated.trim(),platforms)
+      date.hidden = true
+      headings = [...active.querySelectorAll('h2')]
+      topics.replaceChildren(...headings.map((h,i) => {
+        const link = document.createElement('a')
+        h.id = sections[i]
+        link.href = '#' + h.id
+        link.textContent = h.textContent
+        return link
+      }))
+      showContents()
+      markSection()
+    }
+    const url = new URL(location.href)
+    const requested = url.searchParams.get('lang')
+    const preferred = /^zh-(Hant|TW|HK|MO)/i.test(navigator.language) ? 'zh-Hant' :
+      /^en/i.test(navigator.language) ? 'en' : 'zh-Hans'
+    language.onchange = () => {
+      show(language.value)
+      if (location.protocol === 'http:' || location.protocol === 'https:') {
+        url.searchParams.set('lang',language.value)
+        url.hash = ''
+        history.replaceState(null,'',url)
+      }
+    }
+    language.parentElement.hidden = topics.parentElement.hidden = false
+    show(articles.some(a => a.lang === requested) ? requested : preferred)
+    addEventListener('scroll',markSection,{passive:true})
+  </script>
+</body>
+</html>
