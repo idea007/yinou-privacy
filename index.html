@@ -217,11 +217,12 @@
   <p><strong>锁屏上的播放控件</strong>可能显示曲名和进度。如果开启“迷你舞者”，切到后台时的舞姿和人偶图像也可能显示在锁屏与灵动岛上。可在音偶设置中关闭此功能。</p>
 
   <h2>在线音乐与外部服务</h2>
-  <p>播放尚未下载的精选音乐、环境音，选择示例人偶或使用批量下载时，音偶会向 GitHub 请求相应的公开文件。GitHub 可收到请求的文件名和 IP 地址。下载内容缓存在本机，可在“设置 → 下载管理”移除。你的导入文件不会随请求上传。</p>
+  <p>播放尚未下载的精选音乐或环境音、选择示例人偶或使用批量下载时，音偶会向 GitHub 请求相应的公开文件。GitHub 会统计文件下载次数，也可能记录文件名、IP 地址和请求时间。下载内容缓存在本机，可在“设置 → 下载管理”移除。你的导入文件不会随请求上传。</p>
   <p>经你授权，音偶通过 <strong>Apple Music</strong> 读取歌单和歌曲信息，向 Apple 提交搜索词，播放你选中的歌曲。你可以在系统的“隐私与安全性”设置中撤销媒体与 Apple Music 权限。</p>
   <p>在 <strong>Audius</strong> 栏浏览、搜索或播放时，音偶会向 Audius 请求曲目、歌单和音频。请求可能包含搜索词、流派、曲目或歌单编号及应用名称。</p>
+  <p>Audius 的服务节点可能记录请求和播放情况，利用 IP 地址估算听众人数和所在城市等大致位置，并据此汇总播放统计。搜索服务出错时，日志可能包含搜索词。部分播放记录一旦写入区块链就无法删除。</p>
   <p>仅在开发调试版中，开启 Apple Music 自动调舞速后，音偶可能向 Deezer、MusicBrainz 和 AcousticBrainz 发送公开录音标识来查询节拍。你可以在 Apple Music 曲库中关闭此选项。</p>
-  <p>联网时，服务提供方可能收到 IP 地址等连接信息，并可能在你所在地区以外处理请求。打开外部链接后，相关网站按其隐私政策处理访问数据。你可以只使用内置曲库和本地文件。</p>
+  <p>在线服务提供方可能在你所在地区以外处理请求。有关数据处理和保存期限，请参阅<a href="https://audius.co/documents/PrivacyPolicy.pdf" target="_blank" rel="noopener noreferrer">Audius 隐私政策</a>和<a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener noreferrer">GitHub 隐私声明</a>。打开外部链接后，相关网站按其隐私政策处理访问数据。你也可以只使用内置曲库和本地文件。</p>
 
   <h2>订阅、买断与恢复购买</h2>
   <p>Apple 处理付款、续订和退款。音偶通过 StoreKit 获取商品信息，并在设备上核验商品编号、交易状态、到期或撤销信息，用于解锁功能和恢复购买。音偶不会获得你的 Apple 账户密码或银行卡号。</p>
@@ -229,11 +230,12 @@
 
   <h2>可选统计与反馈</h2>
   <p>在“设置 → 应用分析”开启统计后，音偶只在本机累计打开应用和请求播放的次数。你主动分享时，报告仅包含应用版本与这两项计数，用于改进播放体验。关闭开关会删除本机计数，不影响播放和购买。</p>
-  <p>使用“反馈”时，音偶会附上应用名称和版本。统计和反馈都通过系统分享，由你选择接收人并确认发送。若直接发邮件给我们，我们也会收到发件地址和你提供的内容。请勿发送密码、付款凭证或私人影音。</p>
+  <p>音偶会在反馈中附上应用名称和版本。你可以通过系统分享选择接收人并确认发送。如果你把反馈或统计报告发给我们，我们只用发件邮箱回复你。我们会根据问题描述提供支持，也会分析反馈正文、使用建议和你主动分享的统计报告，了解常见问题并改进产品。请勿发送密码、付款凭证或私人影音。</p>
 
   <h2>保存、删除与信息保护</h2>
   <p>“清理缓存”会清除临时网页和网络缓存，保留模型、偏好和购买权益。你可以更改设置，或在保留原件后删除 App 以移除本机应用数据。已发出的邮件或分享内容需向接收方请求删除。</p>
-  <p>我们仅在处理你发来的反馈、统计或隐私请求所需的最短时间内保留相关信息，处理完成后删除或匿名化，依法需保留的部分除外。我们限制信息访问范围，不出售个人信息，不用于跨应用广告跟踪。若委托第三方处理个人信息，我们会要求其提供同等保护。</p>
+  <p>我们仅在提供支持和分析产品问题所需的时间内保留你发来的反馈和统计报告，处理和分析完成后删除或匿名化。隐私请求在处理完成后删除或匿名化。依法需要保留的信息除外。此安排仅适用于我们收到的信息。清除本机缓存不会删除在线服务的记录。</p>
+  <p>我们限制信息访问范围，不出售个人信息，不用于跨应用广告跟踪。若委托第三方处理个人信息，我们会要求其提供同等保护。</p>
 
   <h2>未成年人和政策更新</h2>
   <p>未成年人请与监护人一起阅读本政策。未满 14 周岁的儿童应在监护人同意和指导下使用。请勿向我们发送儿童个人信息。监护人如发现误发，可联系我们删除。</p>
@@ -254,11 +256,12 @@
   <p><strong>鎖定畫面上的播放控制項</strong>可能顯示曲名和進度。開啟「迷你舞者」後，切換到背景時的舞姿和人偶影像也可能出現在鎖定畫面與動態島上。可在音偶設定中關閉此功能。</p>
 
   <h2>線上音樂與外部服務</h2>
-  <p>播放尚未下載的精選音樂、環境音，選擇範例人偶或使用批次下載時，音偶會向 GitHub 要求對應的公開檔案。GitHub 可收到要求的檔名和 IP 位址。下載內容快取在本機，可在「設定 → 下載管理」移除。你的匯入檔案不會隨要求上傳。</p>
+  <p>播放尚未下載的精選音樂或環境音、選擇範例人偶或使用批次下載時，音偶會向 GitHub 要求對應的公開檔案。GitHub 會統計檔案下載次數，也可能記錄檔名、IP 位址和請求時間。下載內容快取在裝置上，可在「設定 → 下載管理」移除。你匯入的檔案不會隨請求上傳。</p>
   <p>經你授權後，音偶會透過 <strong>Apple Music</strong> 讀取播放列表和歌曲資訊，將搜尋詞傳送給 Apple，並播放你選取的歌曲。你可以在系統的「隱私權與安全性」設定中撤銷媒體與 Apple Music 權限。</p>
   <p>在 <strong>Audius</strong> 分頁瀏覽、搜尋或播放時，音偶會向 Audius 要求曲目、播放列表和音訊。要求可能包含搜尋詞、曲風、曲目或播放列表編號及 App 名稱。</p>
+  <p>Audius 的服務節點可能記錄請求和播放情形，利用 IP 位址估算聽眾人數和所在城市等概略位置，並據此彙整播放統計。搜尋服務發生錯誤時，紀錄中可能包含搜尋字詞。部分播放紀錄一旦寫入區塊鏈就無法刪除。</p>
   <p>僅在開發測試版中，開啟 Apple Music 自動調整舞速後，音偶可能向 Deezer、MusicBrainz 和 AcousticBrainz 傳送公開錄音識別碼來查詢節拍。你可以在 Apple Music 曲庫中關閉此選項。</p>
-  <p>連線時，服務提供者可能收到 IP 位址等連線資訊，並可能在你所在地區以外處理要求。開啟外部連結後，相關網站依其隱私權政策處理瀏覽資料。你也可以只使用內建曲庫與本機檔案。</p>
+  <p>線上服務提供者可能在你所在地區以外處理請求。處理方式和保存期限請參閱<a href="https://audius.co/documents/PrivacyPolicy.pdf" target="_blank" rel="noopener noreferrer">Audius 隱私權政策</a>和<a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener noreferrer">GitHub 隱私權聲明</a>。開啟外部連結後，相關網站依其隱私權政策處理瀏覽資料。你也可以只使用內建曲庫與本機檔案。</p>
 
   <h2>訂閱、買斷與回復購買</h2>
   <p>Apple 處理付款、續訂和退款。音偶透過 StoreKit 取得商品資訊，並在裝置上驗證商品編號、交易狀態、到期或撤銷資訊，用於解鎖功能和回復購買。音偶不會取得你的 Apple 帳號密碼或銀行卡號。</p>
@@ -266,11 +269,12 @@
 
   <h2>選用統計與意見回饋</h2>
   <p>在「設定 → 應用分析」開啟統計後，音偶只會在裝置上累計開啟 App 和請求播放的次數。你主動分享時，報告只含 App 版本和這兩項計數，用於改善播放體驗。關閉開關會刪除本機計數，不影響播放與購買。</p>
-  <p>使用「意見回饋」時，音偶會附上 App 名稱和版本。統計與回饋均透過系統分享，由你選擇收件人並確認傳送。若直接寄信給我們，我們也會收到寄件地址和你提供的內容。請勿傳送密碼、付款憑證或私人影音。</p>
+  <p>音偶會在回饋中附上 App 名稱和版本。你可以透過系統分享功能選擇收件人並確認傳送。若你將回饋或統計報告寄給我們，我們只會用寄件信箱回覆你。我們會根據問題描述提供支援，也會分析回饋內容、使用建議和你主動分享的統計報告，瞭解常見問題並改善產品。請勿傳送密碼、付款憑證或私人影音。</p>
 
   <h2>保存、刪除與資料保護</h2>
   <p>「清除快取」會清除暫存的網頁和網路快取，保留模型、偏好與購買權益。你可以變更設定，或在保留原始檔案後刪除 App 來移除本機 App 資料。已寄出的郵件或分享內容需向收件人要求刪除。</p>
-  <p>我們僅在處理你寄來的回饋、統計或隱私權請求所需的最短期間內保留資訊，處理完成後刪除或匿名化，依法須保留的部分除外。我們限制資料的存取範圍，不出售個人資料，不用於跨 App 廣告追蹤。若委託第三方處理個人資料，我們會要求對方提供同等保護。</p>
+  <p>我們僅在提供支援和分析產品問題所需的期間內保留你寄來的回饋和統計報告，處理和分析完成後即刪除或匿名化。隱私權請求也會在處理完成後刪除或匿名化。依法須保留的資料除外。此安排僅適用於我們收到的資料。清除裝置快取不會刪除線上服務的紀錄。</p>
+  <p>我們限制資料的存取範圍，不出售個人資料，不用於跨 App 廣告追蹤。若委託第三方處理個人資料，我們會要求對方提供同等保護。</p>
 
   <h2>未成年人與政策更新</h2>
   <p>未成年人請與監護人一同閱讀本政策。未滿 14 歲的兒童應在監護人同意與指導下使用。請勿將兒童個人資料傳送給我們。監護人如發現誤傳，可聯絡我們刪除。</p>
@@ -291,11 +295,12 @@
   <p>Playback controls on the <strong>Lock Screen</strong> may show the track title and progress. If you turn on Mini Dancer, a snapshot of the dancer and pose when you leave the app may also appear on the Lock Screen and Dynamic Island. You can turn this off in Yinou settings.</p>
 
   <h2>Online music and other services</h2>
-  <p>When you select uncached music, ambience or sample dancers, or start a batch download, Yinou requests the corresponding public files from GitHub. GitHub may receive the requested filenames and your IP address. You can remove the local copies in Settings → Downloads. These requests do not upload your imported files.</p>
+  <p>When you select uncached music, ambience or sample dancers, or start a batch download, Yinou requests the corresponding public files from GitHub. GitHub counts downloads and may log the filenames, your IP address and the time of the request. You can remove local copies in Settings → Downloads. These requests do not upload your imported files.</p>
   <p>With your permission, Yinou uses <strong>Apple Music</strong> to read playlists and track information, send search terms to Apple and play the songs you select. You can revoke Media &amp; Apple Music access under Privacy &amp; Security in system settings.</p>
   <p>When you browse, search or stream in the <strong>Audius</strong> library, Yinou requests tracks, playlists and audio from Audius. Requests may include search terms, genres, track or playlist IDs and the app name.</p>
+  <p>Audius service nodes may log requests and plays. They may use IP addresses to estimate audience size and approximate locations, such as cities, for listening statistics. Search terms may appear in error logs. Some play records may be written to a blockchain where they cannot be removed.</p>
   <p>Only in development builds, automatic dance tempo for Apple Music may send public recording identifiers to Deezer, MusicBrainz and AcousticBrainz to look up beats. You can disable this option in the Apple Music library.</p>
-  <p>Online services may receive connection information such as your IP address and process requests outside your region. External websites handle visits under their own privacy policies. You can choose to use only the built-in library and local files.</p>
+  <p>Online services may process requests outside your region. For details about how they handle and retain information, see the <a href="https://audius.co/documents/PrivacyPolicy.pdf" target="_blank" rel="noopener noreferrer">Audius Privacy Policy</a> and the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener noreferrer">GitHub General Privacy Statement</a>. External websites handle visits under their own privacy policies. You can choose to use only the built-in library and local files.</p>
 
   <h2>Subscriptions and purchases</h2>
   <p>Apple handles payments, renewals and refunds. Yinou uses StoreKit to retrieve product details and verify product IDs, transaction status, expiration and revocation on your device. This unlocks features and restores access. Yinou does not receive your Apple Account password or payment card number.</p>
@@ -303,11 +308,12 @@
 
   <h2>Optional analytics and feedback</h2>
   <p>If you opt in under Settings → App analytics, Yinou counts app launches and play requests on your device. When you choose to share a report, it contains only the app version and these two counts to help improve playback. Turning analytics off deletes the local counts. Playback and purchases keep working.</p>
-  <p>Feedback includes the app name and version. The system share sheet lets you choose who receives a report or feedback and confirm sending. If you email us, we receive your email address and the content you send. Please leave out passwords, payment receipts and private media.</p>
+  <p>Yinou includes the app name and version in feedback. You choose a recipient and confirm sending through the system share sheet. If you email us feedback or a report, we use your email address only to reply to you. We use descriptions of issues to provide support. We also analyze feedback, suggestions and reports you choose to send us to understand common issues and improve Yinou. Please leave out passwords, payment receipts and private media.</p>
 
   <h2>Retention, deletion and protection</h2>
   <p>Clear cache removes temporary web and network caches. It keeps your models, preferences and purchases. You can change your settings or, after saving your originals, delete the app to remove local app data. Contact the recipient to request deletion of anything you already shared.</p>
-  <p>We keep feedback, reports and privacy requests only as long as needed to handle them, then delete or anonymize the information unless the law requires retention. We limit access to your information. We do not sell personal information or use it for cross-app ad tracking. If we engage another party to process personal information, we require equivalent protection.</p>
+  <p>We keep feedback and reports only as long as needed to provide support and analyze product issues. We delete or anonymize them once that work is complete. We also delete or anonymize privacy requests once resolved. We may retain information as required by law. These practices apply only to information we receive. Clearing the local cache does not erase records held by online services.</p>
+  <p>We limit access to your information. We do not sell personal information or use it for cross-app ad tracking. If we engage another party to process personal information, we require equivalent protection.</p>
 
   <h2>Children and policy updates</h2>
   <p>Minors should read this policy with a parent or guardian. Children under 14 should use Yinou with a guardian’s permission and guidance. Please avoid sending us children’s personal information. Guardians can ask us to delete anything sent by mistake.</p>
@@ -323,6 +329,7 @@
     <a href="https://www.apple.com.cn/legal/privacy/data/zh-cn/apple-music/" target="_blank" rel="noreferrer">Apple Music</a>
     <a href="https://www.apple.com.cn/legal/privacy/data/zh-cn/app-store/" target="_blank" rel="noreferrer">App Store</a>
     <a href="https://audius.co/documents/PrivacyPolicy.pdf" target="_blank" rel="noreferrer">Audius (PDF)</a>
+    <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener noreferrer">GitHub</a>
     <a href="#top" id="up">返回顶部 ↑</a>
   </footer>
   <script>
