@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0c203d">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="联系音偶开发者，获取 iPhone 和 iPad 上的播放、下载、导入、购买恢复和订阅帮助。">
+  <title>音偶 · 技术支持</title>
+  <style>
+    :root {
+      --ink: #132b46;
+      --line: #dce2e6;
+      color: #34485c;
+      background: #fcfbf8;
+      font: 16px/1.8 -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "PingFang TC", sans-serif;
+    }
+    * { box-sizing: border-box }
+    [hidden] { display: none !important }
+    body, h1, h2, p { margin: 0 }
+    .wrap { width: min(1040px, 90%); margin-inline: auto }
+    a { color: #215d88; text-underline-offset: 4px; overflow-wrap: anywhere }
+    a:hover { color: #8d602b }
+    :focus-visible { outline: 3px solid #568bb2; outline-offset: 4px }
+    header {
+      color: white;
+      background: radial-gradient(ellipse at 74% 0, #3c6187, transparent 52%), linear-gradient(115deg, #0b1c34, #173251 70%, #0a203b);
+      border-bottom: 2px solid #cba46a;
+      padding: 24px 0 36px;
+    }
+    .bar, .brand, footer { display: flex; align-items: center; justify-content: space-between }
+    .brand { font-size: 21px; font-weight: 600; letter-spacing: .1em; gap: 13px }
+    .brand span { font: 500 12px/1 system-ui; letter-spacing: .27em; color: #f2d299; padding-left: 14px; border-left: 1px solid #edce9780 }
+    select { font: inherit; font-size: 14px; color: inherit; background: transparent; border: 1px solid #a6bed7; border-radius: 6px; padding: 0 9px; height: 44px; cursor: pointer }
+    select:focus-visible { outline-color: #ffdc9c }
+    option { color: var(--ink); background: white }
+    h1 { font: 600 clamp(34px, 4.5vw, 50px)/1.25 "Songti SC", "Songti TC", serif; letter-spacing: .08em; margin: 30px 0 8px }
+    :lang(en) h1 { font-family: Georgia, serif; letter-spacing: -.02em; font-weight: 400 }
+    header p { color: #ccdbec; font-size: 15px }
+    article { display: grid; grid-template-columns: minmax(0, 320px) minmax(0, 1fr); gap: 8%; padding-block: 48px 56px }
+    h2 { font-size: 22px; line-height: 1.5; color: var(--ink); margin-bottom: 16px }
+    .mail { display: inline-block; font-size: 19px; font-weight: 600; padding: 6px 0; margin-bottom: 14px }
+    .contact p + p { margin-top: 14px }
+    details { border-top: 1px solid var(--line) }
+    details:last-child { border-bottom: 1px solid var(--line) }
+    summary { display: flex; justify-content: space-between; gap: 14px; align-items: center; padding: 16px 0; color: var(--ink); font-weight: 600; cursor: pointer; list-style: none }
+    summary::-webkit-details-marker { display: none }
+    summary::after { content: ""; flex: none; width: 8px; height: 8px; margin-right: 4px; border: solid #8d602b; border-width: 0 2px 2px 0; transform: rotate(45deg) }
+    details[open] summary::after { transform: rotate(225deg) }
+    details p { padding: 0 18px 18px 0 }
+    footer { border-top: 1px solid var(--line); flex-wrap: wrap; gap: 12px; padding: 22px 0 30px; font-size: 14px; color: #586d81 }
+    @media (max-width: 740px) {
+      .wrap { width: calc(100% - 44px) }
+      header { padding: 14px 0 24px }
+      h1 { margin-top: 20px }
+      article { grid-template-columns: minmax(0, 1fr); gap: 34px; padding-block: 28px 36px }
+      h2 { font-size: 20px; margin-bottom: 8px }
+      .mail { margin-bottom: 8px }
+      details p { padding-right: 0 }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="bar">
+        <div class="brand">音偶 <span lang="en">YINOU</span></div>
+        <select id="language" aria-label="语言 / Language" hidden>
+          <option value="zh-Hans" lang="zh-Hans">简体中文</option>
+          <option value="zh-Hant" lang="zh-Hant">繁體中文</option>
+          <option value="en" lang="en">English</option>
+        </select>
+      </div>
+      <h1>技术支持</h1>
+      <p>iPhone · iPad</p>
+    </div>
+  </header>
+  <main class="wrap">
+    <article lang="zh-Hans" data-title="技术支持" data-privacy="隐私政策">
+      <section class="contact">
+        <h2>联系开发者</h2>
+        <a class="mail" href="mailto:idea0@foxmail.com">idea0@foxmail.com</a>
+        <p>遇到问题或有使用建议，欢迎发邮件。排查问题时，请附上设备型号、系统版本、音偶版本和出现问题前的操作步骤。音偶版本可在「设置 → 关于」中查看。</p>
+        <p>也可以在音偶的「设置 → 反馈」中写好说明，点「分享反馈」，选择邮件并填写上面的地址。</p>
+      </section>
+      <section>
+        <h2>常见问题</h2>
+        <details open>
+          <summary>没有网络时怎么听歌？</summary>
+          <p>打开「曲库 → 精选」，点《卡农》或《白键滑梯》即可播放。这两首曲子已内置，下载完成的曲目也可以离线听。</p>
+        </details>
+        <details>
+          <summary>曲目或人偶下载失败怎么办？</summary>
+          <p>打开「设置 → 下载管理」。如果开启了「仅通过 Wi-Fi 下载」，请先连接 Wi-Fi，再回到曲库或人偶列表重新选择需要的内容。</p>
+        </details>
+        <details>
+          <summary>怎么导入自己的音乐或视频？</summary>
+          <p>打开「曲库 → 导入」，点「本地音乐」或「视频跟舞」，选择设备上的文件。想让人偶跟着视频跳舞，请选 10 分钟以内的独舞片段，尽量让舞者全身始终在画面内。</p>
+        </details>
+        <details>
+          <summary>换了设备，怎么恢复购买？</summary>
+          <p>用购买时的 Apple 账户登录 App Store。联网后，在音偶中打开「设置 → 订阅管理」，点「恢复购买」。如果商品暂时无法载入，请点「重新载入」再试。</p>
+        </details>
+        <details>
+          <summary>怎么关闭月订阅的自动续订？</summary>
+          <p>在「设置 → 订阅管理」中点「管理续订」或「前往关闭续订」，在 Apple 页面选择音偶并取消订阅。也可以直接打开 <a href="https://apps.apple.com/account/subscriptions">Apple 订阅管理</a>。取消后仍可使用到本期结束。</p>
+        </details>
+      </section>
+    </article>
+    <article lang="zh-Hant" data-title="技術支援" data-privacy="隱私權政策" hidden>
+      <section class="contact">
+        <h2>聯絡開發者</h2>
+        <a class="mail" href="mailto:idea0@foxmail.com">idea0@foxmail.com</a>
+        <p>遇到問題或有使用建議，歡迎來信。若要協助排查問題，請附上裝置型號、系統版本、音偶版本，以及發生問題前的操作步驟。可在「設定 → 關於」查看音偶版本。</p>
+        <p>也可以在音偶的「設定 → 意見回饋」中寫好說明，點一下「分享意見」，選擇郵件並填入上方的地址。</p>
+      </section>
+      <section>
+        <h2>常見問題</h2>
+        <details open>
+          <summary>沒有網路時怎麼聽音樂？</summary>
+          <p>開啟「曲庫 → 精選」，點一下《卡农》或《白键滑梯》即可播放。這兩首曲子已內建，下載完成的曲目也能離線播放。</p>
+        </details>
+        <details>
+          <summary>無法下載曲目或人偶怎麼辦？</summary>
+          <p>開啟「設定 → 下載管理」。如果已開啟「僅透過 Wi-Fi 下載」，請先連上 Wi-Fi，再回到曲庫或人偶列表重新選擇所需的內容。</p>
+        </details>
+        <details>
+          <summary>如何匯入自己的音樂或影片？</summary>
+          <p>開啟「曲庫 → 匯入」，點一下「本機音樂」或「影片跟舞」，選擇裝置上的檔案。想讓人偶跟著影片跳舞，請選擇 10 分鐘以內的獨舞片段，盡量讓舞者全身始終在畫面內。</p>
+        </details>
+        <details>
+          <summary>換了裝置，如何回復購買？</summary>
+          <p>用購買時的 Apple 帳號登入 App Store。連上網路後，在音偶中開啟「設定 → 訂閱管理」，點一下「回復購買」。如果暫時無法載入商品，請點一下「重新載入」再試一次。</p>
+        </details>
+        <details>
+          <summary>如何關閉月訂閱的自動續訂？</summary>
+          <p>在「設定 → 訂閱管理」中點一下「管理續訂」或「前往關閉續訂」，在 Apple 頁面選擇音偶並取消訂閱。也可以直接開啟 <a href="https://apps.apple.com/account/subscriptions">Apple 訂閱管理</a>。取消後仍可使用至本期結束。</p>
+        </details>
+      </section>
+    </article>
+    <article lang="en" data-title="Support" data-privacy="Privacy policy" hidden>
+      <section class="contact">
+        <h2>Contact the developer</h2>
+        <a class="mail" href="mailto:idea0@foxmail.com">idea0@foxmail.com</a>
+        <p>Email us with a question or suggestion. If something went wrong, include your device model, system version, Yinou version and the steps that led to the issue. Find the app version in Settings → About.</p>
+        <p>You can also write a message in Settings → Feedback, tap Share feedback, choose Mail and enter the address above.</p>
+      </section>
+      <section>
+        <h2>Common questions</h2>
+        <details open>
+          <summary>What can I play offline?</summary>
+          <p>Open Library → Picks and tap Canon (<span lang="zh-Hans">卡农</span>) or Piano Slide (<span lang="zh-Hans">白键滑梯</span>). Both tracks come with Yinou. You can also play tracks you’ve already downloaded.</p>
+        </details>
+        <details>
+          <summary>Why won’t a track or dancer download?</summary>
+          <p>Check Settings → Downloads. If you’ve enabled Wi-Fi-only downloads, connect to Wi-Fi and select the track or dancer again.</p>
+        </details>
+        <details>
+          <summary>How do I import my own music or video?</summary>
+          <p>Open Library → Import, tap Music file or Video dance and choose a file on your device. For Video dance, use a solo clip up to 10 minutes long. Keep the dancer’s full body in view throughout the clip.</p>
+        </details>
+        <details>
+          <summary>How do I restore purchases on a new device?</summary>
+          <p>Sign in to the App Store with the Apple Account you used to purchase Yinou’s full version. Connect to the internet, open Settings → Manage plan in Yinou and tap Restore purchases. If the plans fail to load, tap Try again.</p>
+        </details>
+        <details>
+          <summary>How do I stop my monthly subscription from renewing?</summary>
+          <p>In Settings → Manage plan, tap Manage renewal or Turn off renewal. Select Yinou on Apple’s page and cancel the subscription. You can also go directly to <a href="https://apps.apple.com/account/subscriptions">Apple subscriptions</a>. Your access continues until the end of the current billing period.</p>
+        </details>
+      </section>
+    </article>
+  </main>
+  <footer class="wrap">
+    <a id="privacy" href="https://idea007.github.io/yinou-privacy/">隐私政策</a>
+    <span>© 2026 PengFei Li</span>
+  </footer>
+  <script>
+    const language = document.querySelector('#language')
+    const articles = [...document.querySelectorAll('article')]
+    const privacy = document.querySelector('#privacy')
+    const url = new URL(location.href)
+    const requested = url.searchParams.get('lang')
+    const preferred = /^zh-(Hant|TW|HK|MO)/i.test(navigator.language) ? 'zh-Hant' :
+      /^en/i.test(navigator.language) ? 'en' : 'zh-Hans'
+
+    function show(lang) {
+      const active = articles.find(article => article.lang === lang)
+      for (const article of articles) article.hidden = article !== active
+      document.documentElement.lang = language.value = lang
+      document.querySelector('h1').textContent = active.dataset.title
+      document.title = (lang === 'en' ? 'Yinou' : '音偶') + ' · ' + active.dataset.title
+      privacy.textContent = active.dataset.privacy
+      privacy.search = '?lang=' + lang
+    }
+
+    language.hidden = false
+    show(articles.some(article => article.lang === requested) ? requested : preferred)
+    language.onchange = () => {
+      show(language.value)
+      if (location.protocol === 'https:' || location.protocol === 'http:') {
+        url.searchParams.set('lang', language.value)
+        history.replaceState(null, '', url)
+      }
+    }
+  </script>
+</body>
+</html>
